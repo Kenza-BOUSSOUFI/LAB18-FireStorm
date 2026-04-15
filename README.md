@@ -82,6 +82,9 @@ S'authentifier avec l'Email et le mot de passe extrait par Frida.
 
 Interroger la Realtime Database pour lire la valeur du Flag.
 
+<img width="1037" height="937" alt="image" src="https://github.com/user-attachments/assets/d9d967b5-9d9a-46ee-9a4a-ed4aa2d1609c" />
+
+
 <img width="945" height="255" alt="image" src="https://github.com/user-attachments/assets/e588277a-ed7d-4831-b475-58c8f1e14dcd" />
 
 
